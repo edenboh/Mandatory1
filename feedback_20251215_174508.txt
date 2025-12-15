@@ -1,0 +1,11 @@
+URL: https://github.com/edenboh/Mandatory1/blob/main/ExercisesXP.py
+suggestions for improvement:
+- In Exercise 1, it is preferable to use the multiplication operator instead of newline character for repeating the string.
+- In Exercise 2, the power operator is ** instead of ^. The bitwise XOR operator was used, instead of the exponentiation operator.
+- In exercise 6, the output for the else statement does not match the instructions. It should only print hello world if a > b.
+Brief justification:
+- correctness: The code addresses all exercises, implementing print statements, variables, mathematical operations, comparison operators, if statements, and user input as outlined in the chapter content. However, in Exercise 1, a newline character was used and the multiplication operator to repeat the string was not. In Exercise 2, the power operator is incorrect, and in exercise 6, the output for the else statement does not match the instructions. It should only print hello world if a > b.
+- readability: The code is generally well-formatted and easy to understand, with clear variable names and comments explaining the logic. Using better spacing would improve readability slightly.
+- performance: The code demonstrates good performance for the given tasks, with efficient use of operators and data types.
+- security: The code does not pose any significant security risks, as it only involves basic input and output operations.
+
