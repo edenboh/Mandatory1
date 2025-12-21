@@ -1,0 +1,10 @@
+URL: https://github.com/edenboh/Mandatory1/blob/main/ExercisesXP.py
+suggestions for improvement:
+- The provided code does not address any of the exercises described in the Chapter Content/Questions. It performs unrelated tasks such as printing strings, performing calculations, and using conditional statements in simple ways, but none of these directly implement the dictionary creation, manipulation, looping, or conditional logic specifically outlined in the exercises.
+- The code should be rewritten to specifically address the tasks outlined in the exercises, such as converting lists to dictionaries, calculating movie ticket costs based on age, manipulating a dictionary with Zara brand information, and creating dictionaries based on Disney characters.
+Brief justification:
+- correctness: The code's purpose is entirely irrelevant to the chapter content; it does not attempt to solve any of the dictionary-related exercises. Therefore, the correctness score is 0%.
+- readability: The code is readable in itself, but irrelevant to the task.
+- performance: The code performs basic operations, but this is not related to the dictionary problems.
+- security: There are no security concerns in the provided code, but that is irrelevant to the problems.
+
